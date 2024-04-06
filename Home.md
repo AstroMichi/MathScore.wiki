@@ -1,3 +1,5 @@
+
+[regolamento_fgs23.pdf](https://github.com/AsrtoMichi/MathScore/files/14892979/regolamento_fgs23.pdf)
 Welcome to the MathScore wiki!
 
 Below I attach some articles of the regulations of the national mathematics finals held in Cesenatico (IT) in 2023. In accordance with these regulations, the program was created.
